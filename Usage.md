@@ -1,5 +1,3 @@
-### Usage
-
 You can use both, keyboard and mouse to navigate between the different components in pacseek.
 
 #### Components
