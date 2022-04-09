@@ -1,0 +1,93 @@
+When pacseek is started the first time, it will generate a configuration file `~/.config/pacseek/config.json`  
+You can either manually edit the file or use the Settings screen make changes.  
+(It's recommended to use the Settings screen since a couple of options only allow specific values)
+
+Save any changes that you've made with the "Apply & Save" button.  
+A warning message will be displayed if you try to quit pacseek when there are unsaved changes.  
+
+### Options
+
+Below you'll find the current list of configuration options.
+
+#### Disable AUR
+
+When enabled/checked, the AUR will not be queried when searching. It'll only search in the repositories defined in `pacman.conf`
+
+#### AUR RPC URL
+
+The URL to the aurweb /rpc endpoint. This endpoint provides REST API's that are being utilized for the searching.  
+In the default configuration it not using the official AUR one. More to that in the "Technical stuff" section.
+
+#### AUR timeout (ms)
+
+This setting defines how long we will wait for a response from the AUR /rpc endpoint (in milliseconds).  
+If the timeout is exceeded we'll cancel and only return the list of repository packages.
+
+#### AUR search delay (ms)
+
+The delay (in milliseconds) that is applied before we start querying for package details.  
+Now with the latest changes to pacseek, this setting is somewhat obsolete.  
+Basically, it will only be applied when the cache is disabled or the entries in the cache expired and you are navigating through the result-list.  
+In that case, it'll re-query package information from the AUR but wait for a certain amount of time before doing so.  
+That's being done to not run unnecessary queries (e.g. if you quickly navigate through the result-list)
+
+#### Disable cache
+
+When start a search, the results will be added to a cache so that we do not query the AUR for package details each time you navigate to another package in the result-list.  
+Enabling this option will completely disable caching and force pacseek to run a request every time you search or select another package.  
+Disabling the cache is not recommended since it wasting server resources. I'm considering to remove this option at some point.
+
+#### Cache expiry (m)
+
+The number of minutes until cached search and package-info data expires.
+
+#### Max search results
+
+The maximum number of results that are being displayed in the result-list.  
+
+*Note that when "Search mode" is set to "StartsWith" we are limited to 100 results from the AUR.  
+This is a limitation of type of API call that is being used (using the official endpoint there is even a max of 20*
+
+#### Search mode
+
+There are two modes available at the moment. With "Contains" it will show results where the name/description contains the search-term (any position). Using the "StartsWith" option, only those packages are shown where the very beginning of a package name/description matched the search-term.
+
+#### Search by
+
+Allows you to define if only the package name is being matched against the search-term or the description as well.
+
+#### Pacman DB path
+
+The path to the pacman database files.
+
+#### Pacman config path
+
+The path to the pacman configuration file
+
+#### Separate commands for AUR
+
+In case you do not use an AUR helper where you can utilize one command for installing repository as well as AUR packages (or for whatever reason),  
+this setting allows you to define different installation and upgrade commands for AUR packages.  
+Once enabled, two additional options will be visible, allowing you to specify those commands.
+
+#### Install command
+
+This is the command that is being executed when you install a package.  
+The package name is appended to this command.
+
+Example: With the default config, if you install package `pacseek` it'll execute: `yay -S pacseek`
+
+You can also use the expression `{pkg}` in your command. It will then be replaced with the package name prior to execution.  
+In this case the package name is not being appended to the end of the command.
+
+This allows more sophisticated commands to be defined:
+
+Example: `echo "Installing {pkg}..."; sleep 5; yay -S {pkg} && echo "Successfully installed {pkg}"; sleep 5`
+
+#### Upgrade command
+
+The command that is being run when you start an upgrade with <kbd>Ctrl</kbd> + <kbd>U</kbd>
+
+#### Uninstall command
+
+Similar to "Install command" this is the command that is executed when you remove a package.
