@@ -48,3 +48,12 @@ Checkbox and drop-down values can be changed with <kbd>Space</kbd> or <kbd>Enter
 To save your changes, navigate to the "Apply & Save" button and press <kbd>Enter</kbd>.
 
 The individual settings are explained in the [[Configuration]] section...
+
+#### Resizing components
+
+In some cases you might change the size / ration between the result-list and the details components.  
+For example if you have long package names in the result-list.
+
+This can be done with <kbd>Shift</kbd> + <kbd>Left</kbd>/<kbd>Right</kbd>
+
+![resize](https://github.com/moson-mo/pacseek/blob/main/assets/pacseek_resize.gif)
