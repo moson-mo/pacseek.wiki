@@ -57,3 +57,28 @@ For example if you have long package names in the result-list.
 This can be done with <kbd>Shift</kbd> + <kbd>Left</kbd>/<kbd>Right</kbd>
 
 ![resize](https://github.com/moson-mo/pacseek/blob/main/assets/pacseek_resize.gif)
+
+
+#### Command line options
+
+The following options can be used with pacseek:
+
+|Option|Description|
+|-|-|
+|-r|Limit searching to a comma separated list of repositories|
+|-s|Search term|
+
+For example:
+
+Immediately start searching for `linux`, but only within the `core` repository  
+* `$ pacseek -s linux -r core`
+
+Search for `firefox` in `community` and `extra`
+* `$ pacseek -s firefox -r community,extra`
+
+Search for `firefox` in all available repositories
+* `$ pacseek -s firefox`
+* `$ pacseek firefox` (old way of searching still works, but might be removed at some point)
+
+Don't start a search, but limit all results in this session to `core` and `extra`
+* `$ pacseek -r core,extra`
