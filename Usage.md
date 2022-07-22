@@ -67,8 +67,11 @@ The following options can be used with pacseek:
 |-|-|
 |-r|Limit searching to a comma separated list of repositories|
 |-s|Search term|
+|-i|ASCII mode|
 
-For example:
+The `-i`, (ASCII mode) option can be used if your terminal emulator does not support Unicode characters.
+
+Examples:
 
 Immediately start searching for `linux`, but only within the `core` repository  
 * `$ pacseek -s linux -r core`
