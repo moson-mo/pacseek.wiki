@@ -21,6 +21,23 @@ To navigate within the list and select another package, use the arrow keys <kbd>
 When the very first record is selected and you press <kbd>Up</kbd>, the search-bar will be focused again.  
 In case you are somewhere in the middle of the list and want to jump back to the search-bar, press <kbd>Ctrl</kbd> + <kbd>Up</kbd> or <kbd>TAB</kbd>.
 
+#### Sorting
+
+The result-list can be sorted by either clicking on a column header or by using keyboard.  
+To change the order, simply sort again.
+
+By default, the list is sorted by package name in ascending order.
+
+Possible sort options:
+
+|Key binding|Sorts by|
+|-|-|
+|<kbd>Shift</kbd> + <kbd>N</kbd>|package name|
+|<kbd>Shift</kbd> + <kbd>S</kbd>|source/repository|
+|<kbd>Shift</kbd> + <kbd>I</kbd>|installed state|
+|<kbd>Shift</kbd> + <kbd>M</kbd>|last modified date|
+|<kbd>Shift</kbd> + <kbd>P</kbd>|popularity|
+
 #### Installing / Removing a package
 
 To install or remove a package, make sure that the result-list is focused.  
@@ -68,6 +85,7 @@ The following options can be used with pacseek:
 |-r|Limit searching to a comma separated list of repositories|
 |-s|Search term|
 |-i|ASCII mode|
+|-m|Monochrome mode|
 
 The `-i`, (ASCII mode) option can be used if your terminal emulator does not support Unicode characters.
 
