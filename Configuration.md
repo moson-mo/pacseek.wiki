@@ -12,6 +12,7 @@ Below you'll find the current list of configuration options.
 #### Color scheme
 
 You can choose between a couple of different color schemes for pacseek.  
+Additional schemes might be added in the future.
 
 If you want to define your own color, set it to "Custom".  
 That will generate a file `~/.config/pacseek/colors.json` in which you can change the color for various UI elements.  
