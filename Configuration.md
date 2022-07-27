@@ -9,6 +9,18 @@ A warning message will be displayed if you try to quit pacseek when there are un
 
 Below you'll find the current list of configuration options.
 
+#### Color scheme
+
+You can choose between a couple of different color schemes for pacseek.  
+
+If you want to define your own color, set it to "Custom".  
+That will generate a file `~/.config/pacseek/colors.json` in which you can change the color for various UI elements.  
+
+#### Border style
+
+Let's you choose how the borders are being drawn.  
+There are a couple of different styles available.
+
 #### Disable AUR
 
 When enabled/checked, the AUR will not be queried when searching. It'll only search in the repositories defined in `pacman.conf`
