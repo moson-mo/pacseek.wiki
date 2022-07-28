@@ -68,7 +68,7 @@ The individual settings are explained in the [[Configuration]] section...
 
 #### Resizing components
 
-In some cases you might change the size / ration between the result-list and the details components.  
+In some cases you might change the size / ratio between the result-list and the details components.  
 For example if you have long package names in the result-list.
 
 This can be done with <kbd>Shift</kbd> + <kbd>Left</kbd>/<kbd>Right</kbd>
