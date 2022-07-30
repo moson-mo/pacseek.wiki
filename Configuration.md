@@ -104,3 +104,27 @@ The command that is being run when you start an upgrade with <kbd>Ctrl</kbd> + <
 #### Uninstall command
 
 Similar to "Install command" this is the command that is executed when you remove a package.
+
+#### Show PKGBUILD command
+
+The command that is being executed when clicking on "Show PKGBUILD" in the details or pressing <kbd>Ctrl</kbd> + <kbd>P</kbd>.  
+By default `curl` and `less` are being used. (`curl -s "{url}"|less`)  
+The term `{url}` is a placeholder and needs to be included in your custom command.
+
+Some examples:
+
+* micro  
+`curl -s "{url}" | micro -filetype shell`
+
+* nano  
+`curl -s "{url}" | nano -`
+
+* vim  
+`curl -s "{url}" | vim -`
+
+* neovim  
+`curl -s "{url}" | nvim -`
+<br><br>
+
+* Default browser  
+`xdg-open "{url}"`
