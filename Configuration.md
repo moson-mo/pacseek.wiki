@@ -105,7 +105,13 @@ The command that is being run when you start an upgrade with <kbd>Ctrl</kbd> + <
 
 Similar to "Install command" this is the command that is executed when you remove a package.
 
+#### Show PKGBUILD internally
+
+If enabled, the PKGBUILD file will be displayed within pacseek.  
+
 #### Show PKGBUILD command
+
+Only applicable when "Show PKGBUILD internally" is switched off.  
 
 The command that is being executed when clicking on "Show PKGBUILD" in the details or pressing <kbd>Ctrl</kbd> + <kbd>P</kbd>.  
 By default `curl` and `less` are being used. (`curl -s "{url}"|less`)  
