@@ -69,6 +69,11 @@ There are two modes available at the moment. With "Contains" it will show result
 
 Allows you to define if only the package name is being matched against the search-term or the description as well.
 
+#### Compute "Required by"
+
+When switched on, it will compute the list of "Required by" packages and display that in the details.  
+The computation is quite resource intensive and should only be enable if you really need it.  
+
 #### Pacman DB path
 
 The path to the pacman database files.
