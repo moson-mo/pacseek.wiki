@@ -21,6 +21,8 @@ To navigate within the list and select another package, use the arrow keys <kbd>
 When the very first record is selected and you press <kbd>Up</kbd>, the search-bar will be focused again.  
 In case you are somewhere in the middle of the list and want to jump back to the search-bar, press <kbd>Ctrl</kbd> + <kbd>Up</kbd> or <kbd>TAB</kbd>.
 
+To list all installed packages press <kbd>Ctrl</kbd> + <kbd>L</kbd> or use the parameter `-i` when starting pacseek.
+
 #### Sorting
 
 The result-list can be sorted by either clicking on a column header or by using keyboard.  
@@ -48,6 +50,10 @@ This will execute the Install/Uninstall command and suspend pacseek until the ex
 
 To run the upgrade command, hit <kbd>Ctrl</kbd> + <kbd>U</kbd>.  
 If you chose to use separate commands for the AUR, the AUR upgrade command is executed with <kbd>Ctrl</kbd> + <kbd>A</kbd>.
+
+You can also generate a list with upgradable packages with <kbd>Ctrl</kbd> + <kbd>G</kbd> or flag `-u` when starting pacseek.  
+This will download/sync to a temporary database (similar to `checkupdates` from `pacman-contrib`)  
+and perform AUR lookups to display a list of upgradable packages.
 
 #### Settings 
 
@@ -84,10 +90,12 @@ The following options can be used with pacseek:
 |-|-|
 |-r|Limit searching to a comma separated list of repositories|
 |-s|Search term|
-|-i|ASCII mode|
+|-a|ASCII mode|
 |-m|Monochrome mode|
+|-u|Show upgrades after startup|
+|-i|show installed packages after startup|
 
-The `-i`, (ASCII mode) option can be used if your terminal emulator does not support Unicode characters.
+The `-a`, (ASCII mode) option can be used if your terminal emulator does not support Unicode characters.
 
 Examples:
 
