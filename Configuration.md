@@ -84,7 +84,7 @@ The path to the pacman configuration file
 
 #### Separate commands for AUR
 
-In case you do not use an AUR helper where you can utilize one command for installing repository as well as AUR packages (or for whatever reason),  
+In case you do not use an AUR helper where you can utilize the same command for installing repository as well as AUR packages,   
 this setting allows you to define different installation and upgrade commands for AUR packages.  
 Once enabled, two additional options will be visible, allowing you to specify those commands.
 
