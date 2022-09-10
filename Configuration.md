@@ -102,6 +102,12 @@ This allows more sophisticated commands to be defined:
 
 Example: `echo "Installing {pkg}..."; sleep 5; yay -S {pkg} && echo "Successfully installed {pkg}"; sleep 5`
 
+The following variable substitutions are available for the (AUR) Install command:
+
+`{pkg}` -> package name  
+`{pkgbase}` -> package base  
+`{giturl}` -> AUR git repo URL
+
 #### Upgrade command
 
 The command that is being run when you start an upgrade with <kbd>Ctrl</kbd> + <kbd>U</kbd>
@@ -140,7 +146,7 @@ Some examples:
 * Default browser  
 `xdg-open "{url}"`
 
-### Examples for configuring other AUR-Helpers
+### Examples for other AUR-Helpers
 
 By default, pacseek is configured with `yay` for installing/removing or upgrading packages.  
 Here some configuration examples for other AUR-Helpers:
@@ -164,4 +170,3 @@ Here some configuration examples for other AUR-Helpers:
   * NOTE
     * It's recommended to use an AUR-Helper instead: makepkg nor packseek can resolve depedencies present in the AUR
     * Upgrades have to be manually taken care of. Tip: Use the upgrades screen (<kbd>CTRL</kbd>+<kbd>G</kbd>) and rebuild packages if needed.
-<br/>
