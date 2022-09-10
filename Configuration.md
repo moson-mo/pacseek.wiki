@@ -161,12 +161,12 @@ Here some configuration examples for other AUR-Helpers:
 * [paru](https://github.com/Morganamilo/paru)
   * `Install command` -> `paru -S`
   * `Upgrade command` -> `paru`
-  * `Uninstall command` -> `paru -Rs`
+  * `Uninstall command` -> `paru -Rs`<br/><br/>
 * makepkg
   * Place [this script](https://github.com/moson-mo/pacseek/blob/main/scripts/pacseek-install) into a directory that is referenced in your $PATH variable
   * `Install command` -> `pacseek-install {pkgbase} {pkg} {giturl}`
   * `Upgrade command` -> `sudo pacman -Syu`
   * `Uninstall command` -> `sudo pacman -Rs`  
-  * NOTE
+  * **NOTE**
     * It's recommended to use an AUR-Helper instead: makepkg nor packseek can resolve depedencies present in the AUR
     * Upgrades have to be manually taken care of. Tip: Use the upgrades screen (<kbd>CTRL</kbd>+<kbd>G</kbd>) and rebuild packages if needed.
