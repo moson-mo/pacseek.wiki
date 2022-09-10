@@ -139,3 +139,29 @@ Some examples:
 
 * Default browser  
 `xdg-open "{url}"`
+
+### Examples for configuring other AUR-Helpers
+
+By default, pacseek is configured with `yay` for installing/removing or upgrading packages.  
+Here some configuration examples for other AUR-Helpers:
+
+* [aurutils](https://github.com/AladW/aurutils)
+  * Enable the setting `Separate AUR commands`
+  * `AUR Install command` -> `aur sync {pkg} && sudo pacman -S {pkg}`
+  * `AUR Upgrade command` -> `aur sync -u && sudo pacman -Syu`
+  * `Install command` -> `sudo pacman -S`
+  * `Upgrade command` -> `sudo pacman -Syu`
+  * `Uninstall command` -> `sudo pacman -Rs`<br/><br/>
+* [paru](https://github.com/Morganamilo/paru)
+  * `Install command` -> `paru -S`
+  * `Upgrade command` -> `paru`
+  * `Uninstall command` -> `paru -Rs`
+* makepkg
+  * Place [this script](https://github.com/moson-mo/pacseek/blob/main/scripts/pacseek-install) into a directory that is referenced in your $PATH variable
+  * `Install command` -> `pacseek-install {pkgbase} {pkg} {giturl}`
+  * `Upgrade command` -> `sudo pacman -Syu`
+  * `Uninstall command` -> `sudo pacman -Rs`  
+  * NOTE
+    * It's recommended to use an AUR-Helper instead: makepkg nor packseek can resolve depedencies present in the AUR
+    * Upgrades have to be manually taken care of. Tip: Use the upgrades screen (<kbd>CTRL</kbd>+<kbd>G</kbd>) and rebuild packages if needed.
+<br/>
