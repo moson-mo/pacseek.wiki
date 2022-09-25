@@ -14,13 +14,22 @@ Below you'll find the current list of configuration options.
 You can choose between a couple of different color schemes for pacseek.  
 Additional schemes might be added in the future.
 
-If you want to define your own color, set it to "Custom".  
+If you want to define your own colors, set it to "Custom".  
 That will generate a file `~/.config/pacseek/colors.json` in which you can change the color for various UI elements.  
 
 #### Border style
 
 Let's you choose how the borders are being drawn.  
 There are a couple of different styles available.
+
+#### Glyph style
+
+You can choose between a couple of different glyph styles for pacseek.  
+Additional styles might be added in the future.
+
+If you want to define your own glyphs, set it to "Custom".  
+That will generate a file `~/.config/pacseek/glyphs.json` in which you can change the glyph displayed in various UI elements.  
+
 
 #### Disable AUR
 
