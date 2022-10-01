@@ -17,6 +17,10 @@ Additional schemes might be added in the future.
 If you want to define your own colors, set it to "Custom".  
 That will generate a file `~/.config/pacseek/colors.json` in which you can change the color for various UI elements.  
 
+#### Transparent
+
+When enabled, a transparent background color is used instead of black.
+
 #### Border style
 
 Let's you choose how the borders are being drawn.  
@@ -30,6 +34,10 @@ Additional styles might be added in the future.
 If you want to define your own glyphs, set it to "Custom".  
 That will generate a file `~/.config/pacseek/glyphs.json` in which you can change the glyph displayed in various UI elements.  
 
+#### Save window layout
+
+When this option is enabled, the proportions of the components is saved.  
+See [Resizing components](https://github.com/moson-mo/pacseek/wiki/Usage#resizing-components) for more info.
 
 #### Disable AUR
 
@@ -154,6 +162,23 @@ Some examples:
 
 * Default browser  
 `xdg-open "{url}"`
+
+#### Disable news-feed
+
+By default, a news-feed is shown on the "upgrades" screen.  
+When this option is checked, this feature is disabled.
+
+#### New-feed URL(s)
+
+The list of RSS feeds from which news are being fetched.  
+You can define multiple feeds by separating them with `;`.  
+
+The default is: https://archlinux.org/feeds/news/
+
+#### News-feed max items
+
+The maximum number of items to display from the feed(s).  
+All items are being sorted by published date in descending order so you'll always see the latest news. 
 
 ### Examples for other AUR-Helpers
 
