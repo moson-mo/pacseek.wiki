@@ -19,7 +19,9 @@ That will generate a file `~/.config/pacseek/colors.json` in which you can chang
 
 #### Transparent
 
-When enabled, a transparent background color is used instead of black.
+When enabled, a transparent background color is used instead of black.  
+In some terminal emulators this does not have any effect.  
+In others you'd need to enable this if want transparency.
 
 #### Border style
 
