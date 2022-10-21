@@ -182,6 +182,11 @@ The default is: https://archlinux.org/feeds/news/
 The maximum number of items to display from the feed(s).  
 All items are being sorted by published date in descending order so you'll always see the latest news. 
 
+#### Package column width
+
+Maximum width of the "Package" column in the package list.  
+When 0 (default) it automatically resizes the column based on the content.
+
 ### Examples for other AUR-Helpers
 
 By default, pacseek is configured with `yay` for installing/removing or upgrading packages.  
