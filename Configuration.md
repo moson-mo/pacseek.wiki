@@ -88,6 +88,11 @@ There are two modes available at the moment. With "Contains" it will show result
 
 Allows you to define if only the package name is being matched against the search-term or the description as well.
 
+#### Enable Auto-suggest
+
+Enables auto suggestion of packages while typing in the search bar.
+(like in the search box on aur.archlinux.org)
+
 #### Compute "Required by"
 
 When switched on, it will compute the list of "Required by" packages and display that in the details.  
