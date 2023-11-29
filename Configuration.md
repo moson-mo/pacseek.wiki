@@ -192,6 +192,10 @@ All items are being sorted by published date in descending order so you'll alway
 Maximum width of the "Package" column in the package list.  
 When 0 (default) it automatically resizes the column based on the content.
 
+#### Separate Deps with Newline
+
+Specifies if the list of dependencies is seperated with line-breaks (default) or commas.
+
 ### Examples for other AUR-Helpers
 
 By default, pacseek is configured with `yay` for installing/removing or upgrading packages.  
