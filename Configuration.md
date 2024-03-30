@@ -132,6 +132,7 @@ The following variable substitutions are available for the (AUR) Install command
 `{pkgbase}` -> package base  
 `{giturl}` -> AUR git repo URL
 `{optdepends}` -> space separated list of optional dependencies
+`{repo}`-> Package repository
 
 #### Upgrade command
 
