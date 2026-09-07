@@ -39,6 +39,7 @@ Possible sort options:
 |<kbd>Shift</kbd> + <kbd>I</kbd>|installed state|
 |<kbd>Shift</kbd> + <kbd>M</kbd>|last modified date|
 |<kbd>Shift</kbd> + <kbd>P</kbd>|popularity|
+|<kbd>Shift</kbd> + <kbd>V</kbd>|votes|
 
 #### Installing / Removing a package
 
